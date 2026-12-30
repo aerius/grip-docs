@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # NOTE: Dependabot doesn't update the "overrides" in package.json, so esbuild stays pinned to the version set there
+  - package-ecosystem: "npm"
+    directories:
+      - "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      npm-minor-and-patch:
+        applies-to: "version-updates"
+        update-types:
+          - "patch"
+          - "minor"
